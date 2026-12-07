@@ -18,6 +18,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<!--
 ## And here's what I already know
 ![Python](https://img.shields.io/badge/Python-333333?style=for-the-bardge&logo=Python)
 ![Docker](https://img.shields.io/badge/Docker-333333?style=for-the-bardge&logo=docker)
@@ -41,3 +42,13 @@ Here are some ideas to get you started:
 ![Celery](https://img.shields.io/badge/Celery-333333?style=for-the-bardge&logo=Celery)
 ![mypy](https://img.shields.io/badge/mypy-333333?style=for-the-bardge&logo=mypy)
 ![black](https://img.shields.io/badge/black-333333?style=for-the-bardge&logo=black)
+-->
+
+### Tech stack
+- **Languages & frameworks:** Python, TypeScript, Django/DRF, FastAPI, Flask, Pydantic
+- **Async & messaging:** Celery, RabbitMQ, Redis, REST API
+- **Databases:** PostgreSQL, SQLAlchemy, Alembic
+- **DevOps:** Docker, Podman, GitLab CI/CD, GitHub Actions, Linux
+- **Testing & quality:** pytest, mypy, ruff, black, isort, Flake8, pre-commit
+- **AI / LLM:** LLM APIs (Anthropic, Groq), structured output (JSON Schema + Pydantic), Claude Code, OpenCode
+- **Integrations:** Bitrix24, Redmine, Dadata
